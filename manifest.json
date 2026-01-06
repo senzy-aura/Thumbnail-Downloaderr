@@ -1,0 +1,28 @@
+{
+  "manifest_version": 3,
+  "name": "YouTube Thumbnail Downloader Pro",
+  "version": "1.0.0",
+  "description": "Download YouTube thumbnails in all available qualities with ultimate animations",
+  "author": "Thumbnailer Pro",
+  "permissions": [
+    "downloads",
+    "storage"
+  ],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "YouTube Thumbnail Downloader",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    }
+  },
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "content_security_policy": {
+    "extension_pages": "script-src 'self'; object-src 'self'"
+  }
+}

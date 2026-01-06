@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Arthur | Thumbnail Downloader</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Orbitron:wght@500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <div class="logo-container">
+                <i class="fas fa-play-circle logo-icon"></i>
+                <h1 class="logo-text">Thumbnail Downloader</h1>
+            </div>
+            <p class="tagline">Download YouTube thumbnails in all available qualities with one click</p>
+        </div>
+
+        <div class="main-card">
+            <div class="input-section">
+                <div class="input-label">
+                    <i class="fas fa-link"></i>
+                    <span>YouTube Video URL</span>
+                </div>
+                <div class="url-input-container">
+                    <i class="fas fa-video url-icon"></i>
+                    <input type="text" id="urlInput" class="url-input" placeholder="Paste YouTube Video Link Here" autocomplete="off">
+                </div>
+                <div id="statusMessage" class="status-message"></div>
+            </div>
+
+            <div class="button-container">
+                <button id="extractBtn" class="btn btn-primary">
+                    <i class="fas fa-bolt"></i>
+                    Extract Thumbnails
+                </button>
+                <button id="clearBtn" class="btn btn-secondary">
+                    <i class="fas fa-broom"></i>
+                    Clear All
+                </button>
+            </div>
+
+            <div id="thumbnailSection" class="thumbnail-section">
+                <h3 class="section-title">
+                    <i class="fas fa-images"></i>
+                    Available Thumbnails
+                </h3>
+                <div id="thumbnailContainer" class="thumbnail-container">
+                    <!-- Thumbnails will be dynamically inserted here -->
+                </div>
+            </div>
+
+            <div id="historySection" class="history-section">
+                <h3 class="section-title">
+                    <i class="fas fa-history"></i>
+                    Download History
+                </h3>
+                <div id="historyList" class="history-list">
+                    <!-- History items will be dynamically inserted here -->
+                </div>
+            </div>
+        </div>
+
+        <div class="footer">
+            <p>© 2025 Made By Arthur | Youtube Thumbnail Downloader</p>
+        </div>
+    </div>
+
+    <script src="popup.js"></script>
+</body>
+</html>
